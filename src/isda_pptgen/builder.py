@@ -510,13 +510,15 @@ def insert_scripture_slide(
                         insert_text(
                             verse_paragraph, verse_separator, size=1, color="white"
                         )
-                    insert_text(
-                        verse_paragraph,
-                        verse[0] + " ",
-                        size=1,
-                        color="pink",
-                        superscript=True,
-                    )
+                    # Omit the verse number when the passage is a single verse.
+                    if len(text) > 1:
+                        insert_text(
+                            verse_paragraph,
+                            verse[0] + " ",
+                            size=1,
+                            color="pink",
+                            superscript=True,
+                        )
                 insert_text(verse_paragraph, verse[1], size=1, color="white")
         elif shape.name == "reference":
             shape.text_frame.clear()
