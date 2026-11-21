@@ -18,6 +18,7 @@ from isda_pptgen.duplicate import duplicate_slide
 # defining the template slides in the order they appear in the template
 TEMPLATE = (
     "start_slide",
+    "intermission_slide",
     "media_with_caption_slide",
     "simple_title_slide",
     "title_with_logo_slide",
@@ -163,6 +164,30 @@ def insert_start_slide(presentation: Presentation, date: datetime.date = None):
                     date_paragraph, suffix, size=0, color="white", superscript=True
                 )
                 insert_text(date_paragraph, month_year, size=0, color="white")
+
+def insert_intermission_slide(presentation: Presentation, date: datetime.date = None):
+	"""Inserts the intermission slide."""
+	slide = duplicate_slide(presentation, TEMPLATE.index("intermission_slide"))
+
+	if date:
+		day = date.day
+		if 11 <= (day % 100) <= 13:
+			suffix = "th"
+		else:
+			suffix = {1: "st", 2: "nd", 3: "rd"}.get(day % 10, "th")
+
+		month_year = date.strftime(" %B %Y")
+
+		for shape in slide.shapes:
+			if shape.name == "date":
+				shape.text_frame.clear()
+				date_paragraph = shape.text_frame.paragraphs[0]
+				date_paragraph.alignment = PP_ALIGN.RIGHT
+				insert_text(date_paragraph, str(day), size=0, color="white")
+				insert_text(
+					date_paragraph, suffix, size=0, color="white", superscript=True
+				)
+				insert_text(date_paragraph, month_year, size=0, color="white")
 
 
 def insert_video_slide(

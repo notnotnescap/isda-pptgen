@@ -22,6 +22,7 @@ from isda_pptgen.builder import (
     insert_end_slide,
     insert_external_song_by_id,
     insert_hymn,
+    insert_intermission_slide,
     insert_membership_transfer_slide,
     insert_scripture_slide,
     insert_sermon_title_slide,
@@ -120,8 +121,12 @@ def get_bible_verses(reference, version="kjv"):
     try:
         with urllib.request.urlopen(req) as response:
             data = json.loads(response.read().decode())
+            # bible-api.com embeds newlines in verse text (especially poetic
+            # books like Psalms), which would render as random line breaks on
+            # the slide. Collapse all whitespace runs into single spaces.
             return tuple(
-                (str(v["verse"]), v["text"].strip()) for v in data.get("verses", [])
+                (str(v["verse"]), " ".join(v["text"].split()))
+                for v in data.get("verses", [])
             )
     except Exception as e:
         print(f"Error fetching {reference}: {e}")
@@ -253,11 +258,11 @@ def build_presentation(config: dict):
     print("Building presentation...")
     # start slides
     insert_start_slide(presentation, date)
+
     insert_title_with_logo_slide(
-        presentation, "Sabbath School Offering & Mission Spotlight"
+        presentation, "Mission Spotlight"
     )
 
-    # mission spotlight
     if mission_spotlight_url != "":
         insert_video_if_available(
             presentation,
@@ -265,6 +270,11 @@ def build_presentation(config: dict):
             f"{media_dir}/mission-spotlight.png",
             "Mission Spotlight",
         )
+
+    insert_title_with_logo_slide(
+        presentation, "Sabbath School"
+    )
+    insert_intermission_slide(presentation, date)
 
     # song service
     insert_title_with_logo_slide(presentation, "Song Service")

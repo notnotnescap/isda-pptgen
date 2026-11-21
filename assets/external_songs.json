@@ -1425,5 +1425,114 @@
         "text": "Amazing help, no more alone\nNew family, new heavenly home\nAmazing grace, how sweet the sound\nI come and lay my burdens down\nI come and lay my burdens down\nI come and lay my burdens down"
       }
     ]
+  },
+  {
+    "id": 50,
+    "name": "Jesus loves me this I know",
+    "author": null,
+    "key": null,
+    "lyrics": [
+      {
+        "type": "verse",
+        "label": "1",
+        "text": "Jesus loves me, this I know,\nfor the Bible tells me so.\nLittle ones to him belong;\nthey are weak, but he is strong."
+      },
+      {
+        "type": "refrain",
+        "label": "Refrain",
+        "text": "Yes, Jesus loves me! Yes, Jesus loves me!\nYes, Jesus loves me! The Bible tells me so."
+      },
+      {
+        "type": "verse",
+        "label": "2",
+        "text": "Jesus loves me he who died\nheaven's gate to open wide.\nHe will wash away my sin,\nlet his little child come in."
+      },
+      {
+        "type": "refrain",
+        "label": "Refrain",
+        "text": "Yes, Jesus loves me! Yes, Jesus loves me!\nYes, Jesus loves me! The Bible tells me so."
+      },
+      {
+        "type": "verse",
+        "label": "3",
+        "text": "Jesus loves me, this I know,\nas he loved so long ago,\ntaking children on his knee,\nsaying, \"Let them come to me.\""
+      },
+      {
+        "type": "refrain",
+        "label": "Refrain",
+        "text": "Yes, Jesus loves me! Yes, Jesus loves me!\nYes, Jesus loves me! The Bible tells me so."
+      }
+    ]
+  },
+  {
+    "id": 51,
+    "name": "People Need the Lord",
+    "author": null,
+    "key": null,
+    "lyrics": [
+      {
+        "type": "verse",
+        "label": "1",
+        "text": "Every day they pass me by\nI can see it in their eyes\nEmpty people filled with care\nHeaded who knows where\nOn they go through private pain\nLiving fear to fear\nLaughter hides their silent cries\nOnly Jesus hears"
+      },
+      {
+        "type": "refrain",
+        "label": "Chorus",
+        "text": "People need the Lord\nPeople need the Lord\nAt the end of broken dreams\nHe's the open door\nPeople need the Lord\nPeople need the Lord\nWhen will we realize\nPeople need the Lord?"
+      },
+      {
+        "type": "verse",
+        "label": "2",
+        "text": "We are called to take His light\nTo a world where wrong seems right\nWhat could be too great a cost\nFor sharing life with one who's lost?\nThrough His love our hearts can feel\nAll the grief they bear\nThey must hear the words of life\nOnly we can share"
+      },
+      {
+        "type": "refrain",
+        "label": "Chorus",
+        "text": "People need the Lord\nPeople need the Lord\nAt the end of broken dreams\nHe's the open door\nPeople need the Lord\nPeople need the Lord\nWhen will we realize\nThat we must give our lives\nFor people need the Lord?"
+      },
+      {
+        "type": "outro",
+        "label": "Outro",
+        "text": "People need the Lord"
+      }
+    ]
+  },
+  {
+    "id": 52,
+    "name": "Master The Tempest is Raging",
+    "author": null,
+    "key": null,
+    "lyrics": [
+      {
+        "type": "verse",
+        "label": "1",
+        "text": "Master, the tempest is raging! \nThe billows are tossing high! \nThe sky is o'ershadowed with blackness; \nNo shelter or help is nigh; \nCarest Thou not that we perish? \nHow canst Thou lie asleep, \nWhen each moment so madly is threatening \nA grave in the angry deep?"
+      },
+      {
+        "type": "refrain",
+        "label": "Refrain",
+        "text": "The winds and the waves shall obey My will, \nPeace, be still! \nWhether the wrath of the storm-tossed sea, \nOr demons, or men, or whatever it be, \nNo water can swallow the ship where lies \nThe Master of ocean, and earth, and skies; \nThey all shall sweetly obey My will; \nPeace, be still! Peace, be still! \nThey all shall sweetly obey My will; \nPeace, peace, be still!"
+      },
+      {
+        "type": "verse",
+        "label": "2",
+        "text": "Master, with anguish of spirit \nI bow in my grief today; \nThe depths of my sad heart are troubled; \nO, waken and save, I pray! \nTorrents of sin and of anguish \nSweep o'er my sinking soul; \nAnd I perish! I perish I dear Master; \nO hasten, and take control."
+      },
+      {
+        "type": "refrain",
+        "label": "Refrain",
+        "text": "The winds and the waves shall obey My will, \nPeace, be still! \nWhether the wrath of the storm-tossed sea, \nOr demons, or men, or whatever it be, \nNo water can swallow the ship where lies \nThe Master of ocean, and earth, and skies; \nThey all shall sweetly obey My will; \nPeace, be still! Peace, be still! \nThey all shall sweetly obey My will; \nPeace, peace, be still!"
+      },
+      {
+        "type": "verse",
+        "label": "3",
+        "text": "Master, the terror is over, \nThe elements sweetly rest; \nEarth's sun in the calm lake is mirrored, \nAnd heaven's within my breast; \nLinger, O blessed Redeemer, \nLeave me alone no more; \nAnd with joy I shall make the blest harbor, \nAnd rest on the blissful shore."
+      },
+      {
+        "type": "refrain",
+        "label": "Refrain",
+        "text": "The winds and the waves shall obey My will, \nPeace, be still! \nWhether the wrath of the storm-tossed sea, \nOr demons, or men, or whatever it be, \nNo water can swallow the ship where lies \nThe Master of ocean, and earth, and skies; \nThey all shall sweetly obey My will; \nPeace, be still! Peace, be still! \nThey all shall sweetly obey My will; \nPeace, peace, be still!"
+      }
+    ]
   }
 ]
