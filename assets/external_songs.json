@@ -1534,5 +1534,33 @@
         "text": "The winds and the waves shall obey My will, \nPeace, be still! \nWhether the wrath of the storm-tossed sea, \nOr demons, or men, or whatever it be, \nNo water can swallow the ship where lies \nThe Master of ocean, and earth, and skies; \nThey all shall sweetly obey My will; \nPeace, be still! Peace, be still! \nThey all shall sweetly obey My will; \nPeace, peace, be still!"
       }
     ]
+  },
+  {
+    "id": 53,
+    "name": "You Deserve the Glory",
+    "author": null,
+    "key": null,
+    "lyrics": [
+      {
+        "type": "verse",
+        "label": "1",
+        "text": "You deserve the glory and the honor\nAnd we lift our hands in worship\nAs we praise Your holy name\nYou deserve the glory and the honor\nAnd we lift our hands in worship\nAs we praise Your holy name"
+      },
+      {
+        "type": "refrain",
+        "label": "Chorus",
+        "text": "For You are great, You do miracles so great\nThere is no one else like You, there is no one else like You\nFor You are great, You do miracles so great\nThere is no one else like You, there is no one else like You"
+      },
+      {
+        "type": "verse",
+        "label": "2",
+        "text": "You deserve the glory and the honor\nAnd we lift our hands in worship\nAs we praise Your holy name\nYou deserve the glory and the honor\nAnd we lift our hands in worship\nAs we praise Your holy name"
+      },
+      {
+        "type": "refrain",
+        "label": "Chorus",
+        "text": "For You are great, You do miracles so great\nThere is no one else like You, there is no one else like You\nFor You are great, You do miracles so great\nThere is no one else like You, there is no one else like You"
+      }
+    ]
   }
 ]
