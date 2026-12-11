@@ -1,8 +1,20 @@
 import argparse
+import datetime
 
 import gspread
 
 SPREADSHEET_ID = "1un6Na8K3DR6b-xXi_npPlgqtTaxS7XdKD5yAYEcFVy0"
+
+
+def _extract_year(date_str: str) -> int:
+    """Extract the year from a date string, defaulting to the current year."""
+    for fmt in ("%Y-%m-%d", "%m/%d/%Y", "%d/%m/%Y"):
+        try:
+            return datetime.datetime.strptime(date_str, fmt).date().year
+        except ValueError:
+            continue
+    # Year-less formats (e.g. "4/18") refer to the current year.
+    return datetime.date.today().year
 
 
 def fetch_data_for_date(date_str: str) -> dict | None:
@@ -14,8 +26,13 @@ def fetch_data_for_date(date_str: str) -> dict | None:
         # Open the Google Sheet by its ID
         sh = gc.open_by_key(SPREADSHEET_ID)
 
-        # --- 1. Service Details (Assumes first worksheet) ---
-        ws_service = sh.get_worksheet(0)
+        # --- 1. Service Details (Year-specific "YYYY Master List" worksheet) ---
+        year = _extract_year(date_str)
+        try:
+            ws_service = sh.worksheet(f"{year} Master List")
+        except gspread.exceptions.WorksheetNotFound:
+            print(f"Error: Worksheet '{year} Master List' not found in the spreadsheet.")
+            return None
 
         # Helper to extract and warn if empty
         def get_value(row_dict: dict, field_name: str, *possible_keys: str) -> str:
